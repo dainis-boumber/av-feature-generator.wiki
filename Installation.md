@@ -15,6 +15,7 @@ sudo add-apt-repository \
    "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
    $(lsb_release -cs) \
    stable"
+
 sudo apt-get update
 sudo apt-get install docker-ce
 sudo docker run hello-world
@@ -38,7 +39,7 @@ sudo dpkg -i /tmp/nvidia-docker*.deb && rm /tmp/nvidia-docker*.deb
 nvidia-docker run --rm nvidia/cuda nvidia-smi
 ```
 
-Take a look at the general docker commands to see how to build/start/stop the container.
+Take a look at the (https://github.com/dainis-boumber/av-feature-generator/wiki/Docker-commands)[general docker commands to see how to build/start/stop the container]
 
 ## Local installation
 
