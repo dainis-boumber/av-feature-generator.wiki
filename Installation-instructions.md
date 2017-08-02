@@ -60,7 +60,9 @@ chmod +x /tmp/docker-machine &&
 sudo cp /tmp/docker-machine /usr/local/bin/docker-machine
 ```
 
-Go to File>Settings>Docker in PyCharm. Click on docker, make sure all looks reasonable (I just used defaults). G to *Intepreter* and select `Docker Compose` as you interpreter, set remote interpreter path to `python3` instead of `python`. Use the files `yaml` file I made for you. Basically just follow these instructions:
+Go to File>Settings>Docker in PyCharm. Click on docker, make sure all looks reasonable (I just used defaults). G to *Intepreter* and select `Docker Compose` as you interpreter, set remote interpreter path to `python3` instead of `python`. Use the `nvidia-docker-compose.yaml` file I made for you. 
+
+If you got lost amongst all the GUI,  follow these instructions:
 
 https://www.jetbrains.com/help/pycharm/docker.html
 
