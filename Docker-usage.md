@@ -29,6 +29,6 @@ docker stop av-feature-generator
 docker rm av-feature-generator
 ```
 
-#TMUX
+# TMUX
 
-To make navigation without GUI easier, use tmux
+To make navigation without GUI easier, [use tmux](https://github.com/dainis-boumber/av-feature-generator/wiki/tmux)
