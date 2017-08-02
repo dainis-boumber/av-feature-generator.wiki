@@ -1,8 +1,12 @@
-You can either install locally or in a docker container (strongly recommended).
+You can either install [locally](local-installation) or in a [docker container](docker) (strongly recommended).
 
-# Docker 
+## Docker 
 
-**Motivation** 
+[Motivation](motivation)
+[Installation](installation)
+[Connecting PyCharm](pycharm-setup)
+
+## Motivation
 
 1. you do not want to have conflicts due to versioning and have to reinstall things each time something screws up. If your drivers break, CUDA is sending weird messages, tensorflow does not play along, you installed some crap from github and it deleted half of your /usr/lib, your cat typed $ sudo cd / ; rm -rf * ...Whatever the cause, no worries. Just reboot the container from scratch, all your stuff will be there in about 5 seconds.
 
@@ -16,7 +20,7 @@ sudo apt-get install \
     linux-image-extra-$(uname -r) \
     linux-image-extra-virtual
 
-#Install:
+#get and install docker
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 sudo apt-key fingerprint 0EBFCD88
 sudo add-apt-repository \
@@ -31,7 +35,7 @@ sudo docker run hello-world
 #Configure to start on boot (not needed in Ubuntu 16.04 and higher)
 sudo systemctl enable docker
 
-#If hellow world workd, docker has been installed. Now, we do not want to have to sudo for everything. Docker #makes use of sockets which are owned by root. So post install, do the following:
+#If hellow world worked, docker has been installed. Now, we do not want to have to sudo for everything. Docker #makes use of sockets which are owned by root. So post install, do the following:
 sudo groupadd docker
 sudo usermod -aG docker $USER
 
@@ -48,6 +52,8 @@ nvidia-docker run --rm nvidia/cuda nvidia-smi
 ```
 
 Take a look at the [general docker commands to see how to build/start/stop the container](https://github.com/dainis-boumber/av-feature-generator/wiki/Docker-commands)
+
+## PyCharm setup
 
 You can run code and dub inside the container using PyCharm Professional Edition (and most real IDEs). For PyCharm you may (or may not, depends on different factors) need to get `docker-compose` and `docker-machine`:
 ```
