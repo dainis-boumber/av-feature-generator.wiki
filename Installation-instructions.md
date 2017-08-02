@@ -1,6 +1,10 @@
 You can either install locally or in a docker container (strongly recommended).
 
 # Docker 
+
+**Motivation** you do not want to have conflicts due to versioning and have to reinstall things each time something screws up. If your drivers break, CUDA is sending weird messages, tensorflow does not play along, you installed some crap from github and it deleted half of your /usr/lib, your cat typed $ sudo cd / ; rm -rf * ...Whatever the cause, no worries. Just reboot the container from scratch, all your stuff will be there in about 5 seconds.
+
+## Installation
 ```
 #Extras needed for Ubuntu 14.04 and not 16.04:
 sudo apt-get update
@@ -41,18 +45,25 @@ nvidia-docker run --rm nvidia/cuda nvidia-smi
 
 Take a look at the [general docker commands to see how to build/start/stop the container](https://github.com/dainis-boumber/av-feature-generator/wiki/Docker-commands)
 
-You can run code and dub inside the container using PyCharm Professional Edition (and most real IDEs). For PyCharm you need to get `docker-compose`:
+You can run code and dub inside the container using PyCharm Professional Edition (and most real IDEs). For PyCharm you may (or may not, depends on different factors) need to get `docker-compose` and `docker-machine`:
 ```
 sudo pip install docker-compose
+
+curl -L https://github.com/docker/machine/releases/download/v0.12.2/docker-machine-`uname -s`-`uname -m` >/tmp/docker-machine &&
+chmod +x /tmp/docker-machine &&
+sudo cp /tmp/docker-machine /usr/local/bin/docker-machine
 ```
 
-Go to File>Settings>Docker in PyCharm and take things from there. Make sure you connect through Unix socket.
+Go to File>Settings>Docker in PyCharm. Click on docker, make sure all looks reasonable. make sure you connect through Unix socket. Now go to *Intepreter* and select `Docker` as you interpreter (Docker Compose if you are chaining multiple containers). There are also some nifty plugins available.
+
+You are done.
 
 ## Local installation
 
-It may seem easier but dependency and library versioning is all up to you then. That is why I strongly recommend against this option. You at the very least need the correct drivers, CUDAa and:
+It may seem easier but dependency and library versioning is all up to you then. That is why I strongly recommend against this option. You at the very least need the correct drivers, python3, CUDA and:
 ```
 tensorflow 1.2 or higher
 scikit-learn
 spacy
+numpy
 ```
