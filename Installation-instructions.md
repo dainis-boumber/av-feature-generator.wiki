@@ -1,12 +1,6 @@
 You can either install [locally](local-installation) or in a [docker container](docker) (strongly recommended).
 
-## Docker 
-
-[Motivation](motivation)
-
-[Installation](installation)
-
-[Connecting PyCharm](pycharm-setup)
+# Docker 
 
 ## Motivation
 
