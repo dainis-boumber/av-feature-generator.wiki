@@ -58,11 +58,11 @@ chmod +x /tmp/docker-machine &&
 sudo cp /tmp/docker-machine /usr/local/bin/docker-machine
 ```
 
-Go to File>Settings>Docker in PyCharm. Click on docker, make sure all looks reasonable (I just used defaults). Use these instructions:
+Go to File>Settings>Docker in PyCharm. Click on docker, make sure all looks reasonable (I just used defaults). G to *Intepreter* and select `Docker` as you interpreter (Docker Compose if you are chaining multiple containers). Use these instructions:
 
 https://www.jetbrains.com/help/pycharm/docker.html
 
-You can also go to *Intepreter* and select `Docker` as you interpreter (Docker Compose if you are chaining multiple containers) if configuring it under Settings>run does not work for some reason. There are also some nifty plugins available that can help with that.
+There are also some nifty plugins available that can help with Docker stuff.
 
 You are done.
 
