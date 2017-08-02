@@ -68,7 +68,7 @@ They are for Mac, but the differences are described here
 
 https://www.jetbrains.com/help/pycharm/build-execution-deployment.html
 
-To setup how exactly the container itself is being ran (which folders get mounted, etc.), go to Run>Configurations and selected Docker. Follow these instructions:
+To setup how exactly the container itself is being ran (which folders get mounted, etc.), go to Run>Configurations and select Docker Deployment. Specify the image id that you can get using `docker ps`. Specify `av-feature-generator` for the name. Go to the other tab, set the entry point in the repo which is under `/root/.av-feature-generator`. Command to run is typically what you are trying to run there. Follow these instructions:
 
 https://www.jetbrains.com/help/pycharm/run-debug-configuration-docker-deployment.html
 
