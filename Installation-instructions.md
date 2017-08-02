@@ -3,7 +3,9 @@ You can either install [locally](local-installation) or in a [docker container](
 ## Docker 
 
 [Motivation](motivation)
+
 [Installation](installation)
+
 [Connecting PyCharm](pycharm-setup)
 
 ## Motivation
