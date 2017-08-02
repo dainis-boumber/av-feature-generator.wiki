@@ -66,6 +66,10 @@ They are for Mac, but the differences are described here
 
 https://www.jetbrains.com/help/pycharm/build-execution-deployment.html
 
+To setup how exactly the container itself is being ran (which folders get mounted, etc.), go to Run>Configurations and selected Docker. Follow these instructions:
+
+https://www.jetbrains.com/help/pycharm/run-debug-configuration-docker-deployment.html
+
 There are also some nifty plugins available that can help with Docker stuff.
 
 You are done.
