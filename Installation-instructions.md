@@ -62,6 +62,10 @@ Go to File>Settings>Docker in PyCharm. Click on docker, make sure all looks reas
 
 https://www.jetbrains.com/help/pycharm/docker.html
 
+They are for Mac, but the differences are described here
+
+https://www.jetbrains.com/help/pycharm/build-execution-deployment.html
+
 There are also some nifty plugins available that can help with Docker stuff.
 
 You are done.
