@@ -2,7 +2,11 @@ You can either install locally or in a docker container (strongly recommended).
 
 # Docker 
 
-**Motivation** you do not want to have conflicts due to versioning and have to reinstall things each time something screws up. If your drivers break, CUDA is sending weird messages, tensorflow does not play along, you installed some crap from github and it deleted half of your /usr/lib, your cat typed $ sudo cd / ; rm -rf * ...Whatever the cause, no worries. Just reboot the container from scratch, all your stuff will be there in about 5 seconds.
+**Motivation** 
+
+1. you do not want to have conflicts due to versioning and have to reinstall things each time something screws up. If your drivers break, CUDA is sending weird messages, tensorflow does not play along, you installed some crap from github and it deleted half of your /usr/lib, your cat typed $ sudo cd / ; rm -rf * ...Whatever the cause, no worries. Just reboot the container from scratch, all your stuff will be there in about 5 seconds.
+
+2. You do not need to provide installation instructions or explain or even remember yourself what you used. Dockerfiles are self-contained. As long as at some point you added what you installed there to the bottom of the Dockerfile, next time you reset the container it will be there - even if you do it on another machine 5 years from now.
 
 ## Installation
 ```
