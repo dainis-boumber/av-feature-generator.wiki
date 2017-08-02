@@ -1,4 +1,4 @@
-You can either install [locally](local-installation) or in a [docker container](docker) (strongly recommended).
+You can either install locally or in a docker container (strongly recommended).
 
 # Docker 
 
