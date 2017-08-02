@@ -12,7 +12,9 @@ docker build -t av/featue-generator -f Dockerfile.av-feature-generator.txt
 
 ### Run container. `-v` allows you to mount whatever directory you want. Be careful, you are root!
 ```
-nvidia-docker run -it -d --net=av-feature-generator -v <full-path-to-repo>/av-feature-generator:/root/av-feature-generator --name av-feature-generator -p 6006:6006 av/feature-generator
+#replace /media/dainis/DATA/PatternAnalysisLab/Arjun/AV with whatever your full patt to repo is
+
+nvidia-docker run -it -d --net=av-feature-generator -v /media/dainis/DATA/PatternAnalysisLab/Arjun/AV/av-feature-generator:/root/av-feature-generator --name av-feature-generator -p 6006:6006 av/feature-generator
 ```
 ### Attach to container 
 Use nvidia-docker for CUDA, docker for GPU disabled. 
@@ -31,4 +33,4 @@ docker rm av-feature-generator
 
 # TMUX
 
-To make navigation without GUI easier, [use tmux](https://github.com/dainis-boumber/av-feature-generator/wiki/tmux)
+To make navigation without GUI easier, [use tmux](https://github.com/dainis-boumber/av-feature-generator/wiki/tmux) when doing things remotely.
