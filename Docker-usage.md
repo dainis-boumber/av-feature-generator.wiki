@@ -14,6 +14,13 @@ docker build -t av/featue-generator -f Dockerfile.av-feature-generator.txt
 ```
 nvidia-docker run -it -d --net=av-feature-generator -v <full-path-to-repo>/av-feature-generator:/root/av-feature-generator --name av-feature-generator -p 6006:6006 av/feature-generator
 ```
+### Attach to container 
+Use nvidia-docker for CUDA, docker for GPU disabled. 
+```
+nvidia-docker exec -it av-feature-generator bash
+```
+
+To detach, simply type `exit`
 
 ### Restart/stop/remove
 ```
@@ -21,3 +28,7 @@ nvidia-docker restart av-feature-generator
 docker stop av-feature-generator
 docker rm av-feature-generator
 ```
+
+#TMUX
+
+To make navigation without GUI easier, use tmux
