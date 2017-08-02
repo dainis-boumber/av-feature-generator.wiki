@@ -41,7 +41,12 @@ nvidia-docker run --rm nvidia/cuda nvidia-smi
 
 Take a look at the [general docker commands to see how to build/start/stop the container](https://github.com/dainis-boumber/av-feature-generator/wiki/Docker-commands)
 
-You can run code and dub inside the container using PyCharm Professional Edition (and most real IDEs).
+You can run code and dub inside the container using PyCharm Professional Edition (and most real IDEs). For PyCharm you need to get `docker-compose`:
+```
+sudo pip install docker-compose
+```
+
+Go to File>Settings>Docker in PyCharm and take things from there. Make sure you connect through Unix socket.
 
 ## Local installation
 
