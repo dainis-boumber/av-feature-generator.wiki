@@ -12,7 +12,7 @@ docker build -t av/featue-generator -f Dockerfile.av-feature-generator.txt
 
 ### Run container. `-v` allows you to mount whatever directory you want. Be careful, you are root!
 ```
-nvidia-docker run -it -d --net=av-feature-generator -v <full-path-to-repo>/ae-feature-generator:/root/ae-feature-generator --name ae-feature-generator -p 6006:6006 ae/feature-generator
+nvidia-docker run -it -d --net=av-feature-generator -v <full-path-to-repo>/av-feature-generator:/root/av-feature-generator --name ae-feature-generator -p 6006:6006 ae/feature-generator
 ```
 
 ### Restart/stop/remove
