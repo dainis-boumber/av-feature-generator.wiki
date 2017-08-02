@@ -10,6 +10,11 @@ Got to `./docker` from the root of the repo and do
 nvidia-docker build -t av/featue-generator -f Dockerfile.av-feature-generator.txt
 ```
 
+### Create NVIDIA yaml file for PyCharm
+```
+nvidia-docker-compose -G -f Docker-compose.av-feature-generator.yml 
+```
+
 ## The next stages are needed if you had not set it up in PyCharm. IDE will do these for you.
 
 ### Run container. `-v` allows you to mount whatever directory you want. Be careful, you are root!
