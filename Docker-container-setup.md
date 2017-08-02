@@ -7,12 +7,14 @@ docker network create --driver bridge av-feature-generator
 ### Build container
 Got to `./docker` from the root of the repo and do
 ```
-docker build -t av/featue-generator -f Dockerfile.av-feature-generator.txt
+nvidia-docker build -t av/featue-generator -f Dockerfile.av-feature-generator.txt
 ```
+
+## The next stages are needed if you had not set it up in PyCharm. IDE will do these for you.
 
 ### Run container. `-v` allows you to mount whatever directory you want. Be careful, you are root!
 ```
-#replace /media/dainis/DATA/PatternAnalysisLab/Arjun/AV with whatever your full patt to repo is
+#replace /media/dainis/DATA/PatternAnalysisLab/Arjun/AV with whatever your full path to repo is
 
 nvidia-docker run -it -d --net=av-feature-generator -v /media/dainis/DATA/PatternAnalysisLab/Arjun/AV/av-feature-generator:/root/av-feature-generator --name av-feature-generator -p 6006:6006 av/feature-generator
 ```
