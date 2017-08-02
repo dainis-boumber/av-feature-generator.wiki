@@ -51,7 +51,7 @@ Take a look at the [general docker commands to see how to build/start/stop the c
 
 ## PyCharm setup
 
-You can run code and dub inside the container using PyCharm Professional Edition (and most real IDEs). For PyCharm you may (or may not, depends on different factors) need to get `docker-compose` and `docker-machine`:
+You can run code and dub inside the container using PyCharm Professional Edition (and most real IDEs). For PyCharm you need to get `docker-compose` and you may (or may not, depends on different factors) need `docker-machine`:
 ```
 sudo pip install docker-compose
 
@@ -60,23 +60,13 @@ chmod +x /tmp/docker-machine &&
 sudo cp /tmp/docker-machine /usr/local/bin/docker-machine
 ```
 
-Go to File>Settings>Docker in PyCharm. Click on docker, make sure all looks reasonable (I just used defaults). G to *Intepreter* and select `Docker` as you interpreter, set remote interpreter path to `python3` instead of `python`. Use Docker Compose if you are chaining multiple containers. Basically just follow these instructions:
+Go to File>Settings>Docker in PyCharm. Click on docker, make sure all looks reasonable (I just used defaults). G to *Intepreter* and select `Docker Compose` as you interpreter, set remote interpreter path to `python3` instead of `python`. Use the files `yaml` file I made for you. Basically just follow these instructions:
 
 https://www.jetbrains.com/help/pycharm/docker.html
 
 They are for Mac, but the differences are described here
 
 https://www.jetbrains.com/help/pycharm/build-execution-deployment.html
-
-To setup how exactly the container itself is being ran (which folders get mounted, etc.), go to Run>Configurations and select Docker Deployment. Specify the image id that you can get using `docker ps`. Specify `av-feature-generator` for the name. Go to the other tab, set the entry point in the repo which is under `/root/.av-feature-generator`. Command to run is typically what you are trying to run there. Follow these instructions:
-
-https://www.jetbrains.com/help/pycharm/run-debug-configuration-docker-deployment.html
-
-Also make sure you got this part covered:
-
-https://www.jetbrains.com/help/pycharm/configuring-remote-interpreters-via-docker.html
-
-There are also some nifty plugins available that can help with Docker stuff.
 
 You are done.
 
