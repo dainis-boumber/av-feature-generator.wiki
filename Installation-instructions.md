@@ -1,5 +1,4 @@
-You can either install locally or in a docker container (strongly recommended).
-
+You can either install locally or in a docker container or virtualenv
 # Docker 
 
 ## Motivation
@@ -8,7 +7,27 @@ You can either install locally or in a docker container (strongly recommended).
 
 2. You do not need to provide installation instructions or explain or even remember yourself what you used. Dockerfiles are self-contained. As long as at some point you added what you installed there to the bottom of the Dockerfile, next time you reset the container it will be there - even if you do it on another machine 5 years from now.
 
-## Installation
+3. On the other hand, virtualenv retains many of the advantages of the Docker containers while being easier to setup. They however are not self-contained.
+
+## Virtualenv Installation
+```
+apt-get install python3-pip
+python3-pip install virtualenv
+#assuming you want to call your directory research
+virtualenv --system-site-packages -p python3 research 
+source research/bin/activate
+```
+At this point you should see something like this in your terminal:
+```
+(research) dainis@cheburashka:~$
+```
+Now install tensorflow:
+```
+pip3 install --upgrade tensorflow-gpu
+```
+Each time you use tensorflow (or anything in this virtualenv), you must get into it by activating.
+
+## Docker Installation
 ```
 #Extras needed for Ubuntu 14.04 and not 16.04:
 sudo apt-get update
